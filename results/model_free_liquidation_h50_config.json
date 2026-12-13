@@ -1,0 +1,110 @@
+{
+  "out_dir": "results_liquidation_comparison__50_50runs",
+  "system_json": "liquidation_system.json",
+  "Hs": [
+    50
+  ],
+  "m": 200,
+  "simple_m": [
+    1600
+  ],
+  "benchmark_m": [
+    200
+  ],
+  "simple_r": [
+    0.01
+  ],
+  "simple_alpha": [
+    0.1
+  ],
+  "benchmark_r": [
+    0.5
+  ],
+  "benchmark_alpha": [
+    5.0
+  ],
+  "n_runs": 50,
+  "max_iters": 200,
+  "base_seed": 300123,
+  "workers": 2,
+  "system": {
+    "A": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "B": [
+      [
+        -7.27e-06
+      ],
+      [
+        -1.0
+      ]
+    ],
+    "Q": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        5.724500000000001e-08
+      ]
+    ],
+    "QT": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.7222449999999995e-06
+      ]
+    ],
+    "R": [
+      [
+        6.665e-06
+      ]
+    ],
+    "W": [
+      [
+        0.011448999999999999,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "Sigma0": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "mu0": [
+      200.0,
+      500.0
+    ],
+    "K0": [
+      [
+        -0.2,
+        -0.2
+      ]
+    ]
+  },
+  "estimator": "one_point",
+  "error_definition": "C_H(policy) - finite_horizon_timevarying_optimal_cost; no division by optimal cost",
+  "rollouts_per_gradient": "m (simple); H*m (benchmark)",
+  "elapsed_seconds": 385.93742610001937,
+  "timing": "training only; Evaluation reported separately"
+}

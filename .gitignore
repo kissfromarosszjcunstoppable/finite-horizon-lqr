@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+/runs/
+/model_based_fixed_comparison_results/
+/model_based_fixed_tuning_results/
+/model_free_fixed_method_comparison_results/
+/model_free_fixed_joint_tuning_results/

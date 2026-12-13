@@ -1,0 +1,287 @@
+{
+  "selected_configs": [
+    {
+      "H": 10,
+      "method": "simple",
+      "eta": 0.01,
+      "update_rule": "fixed",
+      "finite_opt_cost": 17.282179354756046,
+      "invalid": false,
+      "stop_reason": "max_iters",
+      "n_iters_done": 200,
+      "final_error": 0.003184447182523087,
+      "selection_error": 0.003184447182523087,
+      "error_sum": 17.991738188309764,
+      "total_time": 0.16672190000826959
+    },
+    {
+      "H": 10,
+      "method": "benchmark",
+      "eta": 0.02,
+      "update_rule": "fixed",
+      "finite_opt_cost": 17.282179354756046,
+      "invalid": false,
+      "stop_reason": "max_iters",
+      "n_iters_done": 200,
+      "final_error": 0.03949313601649607,
+      "selection_error": 0.03949313601649607,
+      "error_sum": 30.00607102865429,
+      "total_time": 0.2370476000069175
+    },
+    {
+      "H": 50,
+      "method": "simple",
+      "eta": 0.05,
+      "update_rule": "fixed",
+      "finite_opt_cost": 4.433501953423758,
+      "invalid": false,
+      "stop_reason": "max_iters",
+      "n_iters_done": 200,
+      "final_error": 0.000524206815679662,
+      "selection_error": 0.000524206815679662,
+      "error_sum": 4.469143234274806,
+      "total_time": 1.0875539999979082
+    },
+    {
+      "H": 50,
+      "method": "benchmark",
+      "eta": 0.2,
+      "update_rule": "fixed",
+      "finite_opt_cost": 4.433501953423758,
+      "invalid": false,
+      "stop_reason": "max_iters",
+      "n_iters_done": 200,
+      "final_error": 0.02096138788196189,
+      "selection_error": 0.02096138788196189,
+      "error_sum": 20.632820004008458,
+      "total_time": 1.649329799998668
+    },
+    {
+      "H": 200,
+      "method": "simple",
+      "eta": 0.1,
+      "update_rule": "fixed",
+      "finite_opt_cost": 2.0243743840494006,
+      "invalid": false,
+      "stop_reason": "max_iters",
+      "n_iters_done": 200,
+      "final_error": 0.00013141453368081812,
+      "selection_error": 0.00013141453368081812,
+      "error_sum": 1.2086654536223218,
+      "total_time": 3.740546399989398
+    },
+    {
+      "H": 200,
+      "method": "benchmark",
+      "eta": 0.5,
+      "update_rule": "fixed",
+      "finite_opt_cost": 2.0243743840494006,
+      "invalid": false,
+      "stop_reason": "max_iters",
+      "n_iters_done": 200,
+      "final_error": 0.042220753302542935,
+      "selection_error": 0.042220753302542935,
+      "error_sum": 23.60859179214605,
+      "total_time": 6.469653500011191
+    }
+  ],
+  "selection_metric": "final unnormalized error after max_iters; failures score infinity",
+  "numerical_tie_rule": "within tie_atol of lowest nonnegative final error: smallest sum of errors, then smallest step",
+  "tie_atol": 1e-12,
+  "max_iters": 200,
+  "eta_grid": [
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0
+  ],
+  "system_meta": {
+    "system_source": "default",
+    "initial_policy_source": "default",
+    "model": "linear"
+  },
+  "system": {
+    "A": [
+      [
+        0.5,
+        0.05,
+        0.1,
+        0.2
+      ],
+      [
+        0.0,
+        0.2,
+        0.3,
+        0.1
+      ],
+      [
+        0.06,
+        0.1,
+        0.2,
+        0.4
+      ],
+      [
+        0.05,
+        0.2,
+        0.15,
+        0.1
+      ]
+    ],
+    "B": [
+      [
+        -0.05,
+        -0.01
+      ],
+      [
+        -0.005,
+        -0.01
+      ],
+      [
+        -1.0,
+        -0.01
+      ],
+      [
+        -0.01,
+        -0.9
+      ]
+    ],
+    "Q": [
+      [
+        1.0,
+        0.2,
+        -0.005,
+        0.015
+      ],
+      [
+        0.2,
+        1.1,
+        0.15,
+        0.0
+      ],
+      [
+        -0.005,
+        0.15,
+        0.9,
+        -0.08
+      ],
+      [
+        0.015,
+        0.0,
+        -0.08,
+        0.88
+      ]
+    ],
+    "R": [
+      [
+        0.4,
+        -0.25
+      ],
+      [
+        -0.25,
+        0.7
+      ]
+    ],
+    "W": [
+      [
+        0.1,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.2,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.3
+      ]
+    ],
+    "Sigma0": [
+      [
+        0.1,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.3,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ]
+    ],
+    "mu0": [
+      5.0,
+      2.0,
+      8.0,
+      5.0
+    ],
+    "S0": [
+      [
+        25.1,
+        10.0,
+        40.0,
+        25.0
+      ],
+      [
+        10.0,
+        4.3,
+        16.0,
+        10.0
+      ],
+      [
+        40.0,
+        16.0,
+        65.0,
+        40.0
+      ],
+      [
+        25.0,
+        10.0,
+        40.0,
+        25.5
+      ]
+    ],
+    "K0": [
+      [
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      [
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ]
+    ]
+  }
+}
