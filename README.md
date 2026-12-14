@@ -2,7 +2,7 @@
 
 Experimental code for *Simple Policies for Long Horizons: Policy Gradient in Finite-Horizon LQ Control* (Zhijie Chen and Anran Hu, working paper).
 
-[Paper (PDF)](paper.pdf) · [Anran Hu’s research homepage](https://anranhu.github.io/)
+[Read the working paper](https://anranhu.github.io/drafts/Theoretical_Guarantee_for_the_Simple_Strategy_in_the_LQR_Problem.pdf)
 
 How well can a single stationary feedback gain solve a long finite-horizon linear–quadratic regulator (LQR) problem? We compare stationary and time-varying policies using exact policy gradients on a synthetic system and one-point, rollout-based gradients on synthetic LQR and trade liquidation. The working paper establishes an O(1/H) approximation gap for the stationary policy under its assumptions.
 
